@@ -1,0 +1,34 @@
+%Warning-EOFNEWLINE: /openlane/designs/float_sub/src/lzd_8.sv:21:10: Missing newline at end of file (POSIX 3.206).
+                                                                   : ... Suggest add newline.
+   21 | endmodule
+      |          ^
+                     ... For warning description see https://verilator.org/warn/EOFNEWLINE?v=5.009
+                     ... Use "/* verilator lint_off EOFNEWLINE */" and lint_on around source to disable this message.
+%Warning-EOFNEWLINE: /openlane/designs/float_sub/src/lzd_53.sv:89:10: Missing newline at end of file (POSIX 3.206).
+                                                                    : ... Suggest add newline.
+   89 | endmodule
+      |          ^
+%Warning-EOFNEWLINE: /openlane/designs/float_sub/src/float_subtractor.sv:101:10: Missing newline at end of file (POSIX 3.206).
+                                                                               : ... Suggest add newline.
+  101 | endmodule
+      |          ^
+%Warning-UNUSEDSIGNAL: /openlane/designs/float_sub/src/float_subtractor.sv:44:14: Signal is not used: 'shifted'
+                                                                                : ... In instance float_subtractor
+   44 | logic[115:0] shifted;
+      |              ^~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/float_sub/src/float_subtractor.sv:47:13: Bits of signal are not used: 'shifted_temp_res_man2'[7:0]
+                                                                                : ... In instance float_subtractor
+   47 | logic[60:0] shifted_temp_res_man2;
+      |             ^~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/float_sub/src/lzd_53.sv:28:13: Signal is not used: 'k'
+                                                                      : ... In instance float_subtractor.lzd
+   28 |     integer k;
+      |             ^
+%Warning-UNUSEDSIGNAL: /openlane/designs/float_sub/src/lzd_53.sv:30:16: Signal is not driven, nor used: 'out_prior_encod'
+                                                                      : ... In instance float_subtractor.lzd
+   30 |     logic[2:0] out_prior_encod;
+      |                ^~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/float_sub/src/lzd_53.sv:31:11: Signal is not driven, nor used: 'valid_pen'
+                                                                      : ... In instance float_subtractor.lzd
+   31 |     logic valid_pen;
+      |           ^~~~~~~~~

@@ -1,0 +1,19 @@
+Design Name: float_subtractor
+Run Directory: /openlane/designs/float_sub/runs/RUN_2026.03.22_05.18.01
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/float_sub/runs/RUN_2026.03.22_05.18.01/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/float_sub/runs/RUN_2026.03.22_05.18.01/logs/signoff/41-float_subtractor.lef.lvs.log
+Number of nets: 2713                       |Number of nets: 2713                       
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/float_sub/runs/RUN_2026.03.22_05.18.01/logs/signoff/43-arc.log
+Pin violations: 0
+Net violations: 0

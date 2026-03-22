@@ -1,0 +1,24 @@
+
+49. Printing statistics.
+
+=== float_subtractor ===
+
+   Number of wires:               3028
+   Number of wire bits:           3214
+   Number of public wires:           6
+   Number of public wire bits:     192
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3086
+     $_ANDNOT_                     730
+     $_AND_                         24
+     $_MUX_                        990
+     $_NAND_                        79
+     $_NOR_                        125
+     $_NOT_                        224
+     $_ORNOT_                      208
+     $_OR_                         414
+     $_XNOR_                        57
+     $_XOR_                        235
+

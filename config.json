@@ -1,0 +1,22 @@
+{
+  "DESIGN_NAME": "float_subtractor",
+
+  "VERILOG_FILES": [
+    "dir::src/lzd_8.sv",
+    "dir::src/lzd_53.sv",
+    "dir::src/float_subtractor.sv"
+  ],
+
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 30,
+
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY": 0.55,
+
+  "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+
+  "GRT_REPAIR_ANTENNAS": true,
+  "RUN_HEURISTIC_DIODE_INSERTION": true,
+  "DIODE_CELL": "sky130_fd_sc_hd__diode_2",
+  "DIODE_CELL_PIN": "DIODE"
+}
